@@ -1,0 +1,17 @@
+﻿period,bridge,factor,effect
+2027-03,funnel_effects,lead_volume,-37.799999999999955
+2027-03,funnel_effects,test_drive_rate,-76.95000000000016
+2027-03,funnel_effects,order_rate,-42.749999999999886
+2027-03,funnel_effects,delivery_rate,-0.5
+2027-03,contribution_effects,delivery_volume,-4740000
+2027-03,contribution_effects,net_price,-2392000
+2027-03,contribution_effects,unit_cost,-1196000
+2027-03,contribution_effects,fixed_cost,-1000000
+2027-04,funnel_effects,lead_volume,90.70000000000005
+2027-04,funnel_effects,test_drive_rate,-106.89642857142871
+2027-04,funnel_effects,order_rate,-148.46726190476193
+2027-04,funnel_effects,delivery_rate,-16.33630952380952
+2027-04,contribution_effects,delivery_volume,-5430000
+2027-04,contribution_effects,net_price,-3630000
+2027-04,contribution_effects,unit_cost,-1815000
+2027-04,contribution_effects,fixed_cost,-1000000

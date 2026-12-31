@@ -1,0 +1,12 @@
+id,brand,model,version,date,price_low,price_high,price_type,feature_evidence,scope,source
+B01,乐道,L60,60kWh,2024-09-19,206900,206900,上市整车价,家庭智能电动SUV；60kWh电池,目标价格带,https://www.onvo.cn/news/20240919001
+B02,乐道,L60,85kWh,2024-09-19,235900,235900,上市整车价,85kWh电池；电池租用价格单列不比,目标价格带,https://www.onvo.cn/news/20240919001
+B03,小鹏,G6,长续航Max科技,2025-03-13,176800,176800,上市指导价,全系5C超充及辅助驾驶功能,目标价格带,https://www.xiaopeng.com/news/company_news/5450.html
+B04,小鹏,G6,长续航Max旗舰,2025-03-13,186800,186800,上市指导价,全系5C超充及辅助驾驶功能,目标价格带,https://www.xiaopeng.com/news/company_news/5450.html
+B05,小鹏,G6,超长续航Max旗舰,2025-03-13,198800,198800,上市指导价,全系5C超充及辅助驾驶功能,目标价格带,https://www.xiaopeng.com/news/company_news/5450.html
+B06,比亚迪,海狮07EV,发布价范围（非单一版型）,2024-05-10,189800,239800,上市指导价区间,e平台3.0 Evo；车型技术声明,目标价格带区间,https://static.cninfo.com.cn/finalpage/2024-05-16/1220074699.PDF
+B07,极氪,7X,75度后驱Max,2025-10-28,229800,229800,上市官方零售价,公告全系激光雷达及超快充；活动权益不计,目标价格带,https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130
+B08,极氪,7X,103度后驱Max,2025-10-28,249800,249800,上市官方零售价,全系激光雷达及超快充,目标价格带,https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130
+B09,极氪,7X,103度四驱Ultra,2025-10-28,269800,269800,上市官方零售价,四驱；全系激光雷达及超快充,价格上界邻近,https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130
+B10,零跑,C10,660智享,2026-12-31,132800,132800,配置页指导起价（查阅日）,660km CLTC；81.9kWh；800V，官网页面可变,价格下界邻近,https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10&platform=web
+B11,零跑,C10,660激光雷达,2026-12-31,142800,142800,配置页指导起价（查阅日）,660km CLTC；81.9kWh；800V，官网页面可变,价格下界邻近,https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10&platform=web

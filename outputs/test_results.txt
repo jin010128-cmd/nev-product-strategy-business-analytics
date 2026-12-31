@@ -1,0 +1,19 @@
+test_bridges (test_model.OemTests.test_bridges) ... /workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/market.csv' mode='r' encoding='utf-8'>
+  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/benchmarks.csv' mode='r' encoding='utf-8'>
+  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/funnel.csv' mode='r' encoding='utf-8'>
+  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_capacity_and_risk (test_model.OemTests.test_capacity_and_risk) ... ok
+test_market_bridge (test_model.OemTests.test_market_bridge) ... ok
+test_order_invalid (test_model.OemTests.test_order_invalid) ... ok
+test_scope (test_model.OemTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.028s
+
+OK

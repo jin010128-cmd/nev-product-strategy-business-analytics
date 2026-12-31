@@ -1,0 +1,373 @@
+{
+  "market": [
+    {
+      "period": "2026-05",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 151.0,
+      "nev_penetration": 0.629,
+      "total_yoy": -0.221,
+      "source": "https://www.cada.cn/Trends/info_91_10514.html",
+      "implied_nev_10k": 94.979,
+      "implied_non_nev_10k": 56.021
+    },
+    {
+      "period": "2026-06",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 160.2,
+      "nev_penetration": 0.628,
+      "total_yoy": -0.232,
+      "source": "https://www.cada.cn/Trends/info_91_10533.html",
+      "implied_nev_10k": 100.6056,
+      "implied_non_nev_10k": 59.59439999999999
+    },
+    {
+      "period": "2026-07",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 146.1,
+      "nev_penetration": 0.651,
+      "total_yoy": -0.209,
+      "source": "https://www.nbd.com.cn/articles/2026-08-11/4538533.html",
+      "implied_nev_10k": 95.1111,
+      "implied_non_nev_10k": 50.9889
+    },
+    {
+      "period": "2026-08",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 154.1,
+      "nev_penetration": 0.652,
+      "total_yoy": -0.236,
+      "source": "https://m.cnfin.com/gs-lb/zixun/20260908/4466808_1.html",
+      "implied_nev_10k": 100.4732,
+      "implied_non_nev_10k": 53.62679999999999
+    },
+    {
+      "period": "2026-09",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 161.8,
+      "nev_penetration": 0.67,
+      "total_yoy": -0.28,
+      "source": "https://cada.cn/Trends/info_91_10580.html",
+      "implied_nev_10k": 108.40600000000002,
+      "implied_non_nev_10k": 53.39399999999999
+    },
+    {
+      "period": "2026-10",
+      "scope": "全国乘用车国内零售",
+      "total_retail_10k": 164.3,
+      "nev_penetration": 0.675,
+      "total_yoy": -0.271,
+      "source": "https://cada.cn/Trends/info_91_10597.html",
+      "implied_nev_10k": 110.90250000000002,
+      "implied_non_nev_10k": 53.397499999999994
+    }
+  ],
+  "market_bridge": {
+    "total_effect_10k": 1.675,
+    "penetration_effect_10k": 0.8215000000000008,
+    "delta_10k": 2.4964999999999975
+  },
+  "benchmarks": [
+    {
+      "id": "B01",
+      "brand": "乐道",
+      "model": "L60",
+      "version": "60kWh",
+      "date": "2024-09-19",
+      "price_low": 206900,
+      "price_high": 206900,
+      "price_type": "上市整车价",
+      "feature_evidence": "家庭智能电动SUV；60kWh电池",
+      "scope": "目标价格带",
+      "source": "https://www.onvo.cn/news/20240919001"
+    },
+    {
+      "id": "B02",
+      "brand": "乐道",
+      "model": "L60",
+      "version": "85kWh",
+      "date": "2024-09-19",
+      "price_low": 235900,
+      "price_high": 235900,
+      "price_type": "上市整车价",
+      "feature_evidence": "85kWh电池；电池租用价格单列不比",
+      "scope": "目标价格带",
+      "source": "https://www.onvo.cn/news/20240919001"
+    },
+    {
+      "id": "B03",
+      "brand": "小鹏",
+      "model": "G6",
+      "version": "长续航Max科技",
+      "date": "2025-03-13",
+      "price_low": 176800,
+      "price_high": 176800,
+      "price_type": "上市指导价",
+      "feature_evidence": "全系5C超充及辅助驾驶功能",
+      "scope": "目标价格带",
+      "source": "https://www.xiaopeng.com/news/company_news/5450.html"
+    },
+    {
+      "id": "B04",
+      "brand": "小鹏",
+      "model": "G6",
+      "version": "长续航Max旗舰",
+      "date": "2025-03-13",
+      "price_low": 186800,
+      "price_high": 186800,
+      "price_type": "上市指导价",
+      "feature_evidence": "全系5C超充及辅助驾驶功能",
+      "scope": "目标价格带",
+      "source": "https://www.xiaopeng.com/news/company_news/5450.html"
+    },
+    {
+      "id": "B05",
+      "brand": "小鹏",
+      "model": "G6",
+      "version": "超长续航Max旗舰",
+      "date": "2025-03-13",
+      "price_low": 198800,
+      "price_high": 198800,
+      "price_type": "上市指导价",
+      "feature_evidence": "全系5C超充及辅助驾驶功能",
+      "scope": "目标价格带",
+      "source": "https://www.xiaopeng.com/news/company_news/5450.html"
+    },
+    {
+      "id": "B06",
+      "brand": "比亚迪",
+      "model": "海狮07EV",
+      "version": "发布价范围（非单一版型）",
+      "date": "2024-05-10",
+      "price_low": 189800,
+      "price_high": 239800,
+      "price_type": "上市指导价区间",
+      "feature_evidence": "e平台3.0 Evo；车型技术声明",
+      "scope": "目标价格带区间",
+      "source": "https://static.cninfo.com.cn/finalpage/2024-05-16/1220074699.PDF"
+    },
+    {
+      "id": "B07",
+      "brand": "极氪",
+      "model": "7X",
+      "version": "75度后驱Max",
+      "date": "2025-10-28",
+      "price_low": 229800,
+      "price_high": 229800,
+      "price_type": "上市官方零售价",
+      "feature_evidence": "公告全系激光雷达及超快充；活动权益不计",
+      "scope": "目标价格带",
+      "source": "https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130"
+    },
+    {
+      "id": "B08",
+      "brand": "极氪",
+      "model": "7X",
+      "version": "103度后驱Max",
+      "date": "2025-10-28",
+      "price_low": 249800,
+      "price_high": 249800,
+      "price_type": "上市官方零售价",
+      "feature_evidence": "全系激光雷达及超快充",
+      "scope": "目标价格带",
+      "source": "https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130"
+    },
+    {
+      "id": "B09",
+      "brand": "极氪",
+      "model": "7X",
+      "version": "103度四驱Ultra",
+      "date": "2025-10-28",
+      "price_low": 269800,
+      "price_high": 269800,
+      "price_type": "上市官方零售价",
+      "feature_evidence": "四驱；全系激光雷达及超快充",
+      "scope": "价格上界邻近",
+      "source": "https://app.xinhuanet.com/news/article.html?articleId=ab9deb9b68d8ea04ff72a1782930e130"
+    },
+    {
+      "id": "B10",
+      "brand": "零跑",
+      "model": "C10",
+      "version": "660智享",
+      "date": "2026-12-31",
+      "price_low": 132800,
+      "price_high": 132800,
+      "price_type": "配置页指导起价（查阅日）",
+      "feature_evidence": "660km CLTC；81.9kWh；800V，官网页面可变",
+      "scope": "价格下界邻近",
+      "source": "https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10&platform=web"
+    },
+    {
+      "id": "B11",
+      "brand": "零跑",
+      "model": "C10",
+      "version": "660激光雷达",
+      "date": "2026-12-31",
+      "price_low": 142800,
+      "price_high": 142800,
+      "price_type": "配置页指导起价（查阅日）",
+      "feature_evidence": "660km CLTC；81.9kWh；800V，官网页面可变",
+      "scope": "价格下界邻近",
+      "source": "https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10&platform=web"
+    }
+  ],
+  "benchmark_summary": {
+    "evidence_rows": 11,
+    "brands": 5,
+    "within_price_band_rows": 8,
+    "interpretation": "Row types differ: price interval is not a trim, page snapshot price is not observed transaction. Do not calculate average price or trim penetration."
+  },
+  "assumptions": {
+    "note": "全部为独立假设，非任何企业实际经营销量、售价、预算；目标细分市场不具公开同口径数据，假设用于敏感性分析。金额未税管理口径。",
+    "segment_annual_units": 1000000,
+    "list_price": 199800,
+    "fixed_expense": 500000000,
+    "cases": {
+      "downside": {
+        "share": 0.018,
+        "channel_capacity": 20000,
+        "net_asp": 172000,
+        "variable_cost": 157000
+      },
+      "base": {
+        "share": 0.03,
+        "channel_capacity": 28000,
+        "net_asp": 178000,
+        "variable_cost": 148000
+      },
+      "upside": {
+        "share": 0.045,
+        "channel_capacity": 40000,
+        "net_asp": 181000,
+        "variable_cost": 144000
+      }
+    },
+    "boundary": "净ASP为假设未税收入（不由指导价简单推导）；单车可变成本含制造、营销、交付和质保假设；固定费用包含研发及营销年度分摊，不是投资NPV或完整会计利润。"
+  },
+  "scenarios": {
+    "downside": {
+      "share": 0.018,
+      "channel_capacity": 20000,
+      "net_asp": 172000,
+      "variable_cost": 157000,
+      "units": 18000.0,
+      "revenue": 3096000000.0,
+      "contribution": -230000000.0,
+      "margin_per_vehicle": 15000,
+      "break_even_units": 33333.333333333336,
+      "capacity_binding": false
+    },
+    "base": {
+      "share": 0.03,
+      "channel_capacity": 28000,
+      "net_asp": 178000,
+      "variable_cost": 148000,
+      "units": 28000,
+      "revenue": 4984000000,
+      "contribution": 340000000,
+      "margin_per_vehicle": 30000,
+      "break_even_units": 16666.666666666668,
+      "capacity_binding": true
+    },
+    "upside": {
+      "share": 0.045,
+      "channel_capacity": 40000,
+      "net_asp": 181000,
+      "variable_cost": 144000,
+      "units": 40000,
+      "revenue": 7240000000,
+      "contribution": 980000000,
+      "margin_per_vehicle": 37000,
+      "break_even_units": 13513.513513513513,
+      "capacity_binding": true
+    }
+  },
+  "funnel": [
+    {
+      "period": "2027-03",
+      "kind": "budget",
+      "leads": 10000,
+      "test_drives": 2800,
+      "orders": 840,
+      "deliveries": 756,
+      "asp": 178000,
+      "variable_cost": 148000,
+      "fixed_expense": 35000000
+    },
+    {
+      "period": "2027-03",
+      "kind": "synthetic_observed",
+      "leads": 9500,
+      "test_drives": 2375,
+      "orders": 665,
+      "deliveries": 598,
+      "asp": 174000,
+      "variable_cost": 150000,
+      "fixed_expense": 36000000
+    },
+    {
+      "period": "2027-04",
+      "kind": "budget",
+      "leads": 12000,
+      "test_drives": 3360,
+      "orders": 1008,
+      "deliveries": 907,
+      "asp": 178000,
+      "variable_cost": 148000,
+      "fixed_expense": 35000000
+    },
+    {
+      "period": "2027-04",
+      "kind": "synthetic_observed",
+      "leads": 13200,
+      "test_drives": 3300,
+      "orders": 825,
+      "deliveries": 726,
+      "asp": 173000,
+      "variable_cost": 150500,
+      "fixed_expense": 36000000
+    }
+  ],
+  "bridges": {
+    "2027-03": {
+      "budget_deliveries": 756,
+      "observed_deliveries": 598,
+      "delivery_delta": -158,
+      "funnel_effects": {
+        "lead_volume": -37.799999999999955,
+        "test_drive_rate": -76.95000000000016,
+        "order_rate": -42.749999999999886,
+        "delivery_rate": -0.5
+      },
+      "budget_contribution": -12320000,
+      "observed_contribution": -21648000,
+      "contribution_delta": -9328000,
+      "contribution_effects": {
+        "delivery_volume": -4740000,
+        "net_price": -2392000,
+        "unit_cost": -1196000,
+        "fixed_cost": -1000000
+      }
+    },
+    "2027-04": {
+      "budget_deliveries": 907,
+      "observed_deliveries": 726,
+      "delivery_delta": -181,
+      "funnel_effects": {
+        "lead_volume": 90.70000000000005,
+        "test_drive_rate": -106.89642857142871,
+        "order_rate": -148.46726190476193,
+        "delivery_rate": -16.33630952380952
+      },
+      "budget_contribution": -7790000,
+      "observed_contribution": -19665000,
+      "contribution_delta": -11875000,
+      "contribution_effects": {
+        "delivery_volume": -5430000,
+        "net_price": -3630000,
+        "unit_cost": -1815000,
+        "fixed_cost": -1000000
+      }
+    }
+  }
+}

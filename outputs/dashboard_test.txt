@@ -1,1 +1,1 @@
-PASS: scenario inputs, brand filter, funnel/profit display via DOM shim. Not browser visual QA.
+PASS: 价格与盈亏平衡、筛选、细分市场、目标成本、政策和偏差分解均能正常显示

@@ -1,1 +1,12 @@
-{"note":"全部为独立假设，非任何企业实际经营销量、售价、预算；目标细分市场不具公开同口径数据，假设用于敏感性分析。金额未税管理口径。","segment_annual_units":1000000,"list_price":199800,"fixed_expense":500000000,"cases":{"downside":{"share":0.018,"channel_capacity":20000,"net_asp":172000,"variable_cost":157000},"base":{"share":0.030,"channel_capacity":28000,"net_asp":178000,"variable_cost":148000},"upside":{"share":0.045,"channel_capacity":40000,"net_asp":181000,"variable_cost":144000}},"boundary":"净ASP为假设未税收入（不由指导价简单推导）；单车可变成本含制造、营销、交付和质保假设；固定费用包含研发及营销年度分摊，不是投资NPV或完整会计利润。"}
+{
+  "note": "指导价、渠道让利、份额、成本和固定费用是假设；目标市场规模由 data/segment.csv 计算，不再直接假设。",
+  "list_price": 199800,
+  "fixed_expense": 500000000,
+  "cases": {
+    "downside": {"segment": "low", "share": 0.018, "channel_capacity": 20000, "discount": 0.08, "variable_cost": 157000},
+    "base": {"segment": "mid", "share": 0.030, "channel_capacity": 28000, "discount": 0.05, "variable_cost": 148000},
+    "upside": {"segment": "high", "share": 0.045, "channel_capacity": 40000, "discount": 0.03, "variable_cost": 144000}
+  },
+  "target_cost_prices": [159800, 179800, 199800, 219800],
+  "boundary": "未税净售价 = 指导价 ÷ 1.13 ×（1 − 渠道让利）。渠道让利包括经销商返利、佣金和现金优惠。单车变动成本含制造、营销、交付和质保。固定费用为研发和营销的年度分摊。结果是经营贡献，不是净利润。"
+}

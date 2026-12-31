@@ -1,0 +1,9 @@
+{
+  "vat": 0.13,
+  "years": {
+    "2027": {"purchase_tax": 0.05, "tax_relief_cap": 15000, "new_buy_rate": 0.06, "new_buy_cap": 13000},
+    "2028": {"purchase_tax": 0.10, "tax_relief_cap": 0, "new_buy_rate": 0, "new_buy_cap": 0}
+  },
+  "note": "2027年：购置税减半（每辆最多减1.5万元），直接新购补贴6%（最多1.3万元）。2028年：假设没有接续政策，恢复10%购置税、没有补贴。",
+  "sources": ["https://news.qq.com/rain/a/20261229A0GWBF00", "https://auto.ifeng.com/c/8zGARW74xFu", "https://finance.sina.cn/2026-12-14/detail-inkeaxam4687591.d.html"]
+}

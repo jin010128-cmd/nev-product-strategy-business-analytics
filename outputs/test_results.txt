@@ -1,19 +1,14 @@
-test_bridges (test_model.OemTests.test_bridges) ... /workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/market.csv' mode='r' encoding='utf-8'>
-  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/benchmarks.csv' mode='r' encoding='utf-8'>
-  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/src/model.py:5: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/scratch/1b32c345cc52/nev-product-strategy-business-analytics/data/funnel.csv' mode='r' encoding='utf-8'>
-  def read_csv(name):return list(csv.DictReader((R/'data'/name).open(encoding='utf-8')))
-ResourceWarning: Enable tracemalloc to get the object allocation traceback
-ok
-test_capacity_and_risk (test_model.OemTests.test_capacity_and_risk) ... ok
+test_break_even_really_breaks_even (test_model.OemTests.test_break_even_really_breaks_even) ... ok
+test_bridges (test_model.OemTests.test_bridges) ... ok
 test_market_bridge (test_model.OemTests.test_market_bridge) ... ok
+test_net_price_never_exceeds_list_price_without_vat (test_model.OemTests.test_net_price_never_exceeds_list_price_without_vat) ... ok
 test_order_invalid (test_model.OemTests.test_order_invalid) ... ok
+test_policy (test_model.OemTests.test_policy) ... ok
 test_scope (test_model.OemTests.test_scope) ... ok
+test_segment_is_built_from_models (test_model.OemTests.test_segment_is_built_from_models) ... ok
+test_target_cost_gives_zero_contribution (test_model.OemTests.test_target_cost_gives_zero_contribution) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.028s
+Ran 9 tests in 0.006s
 
 OK

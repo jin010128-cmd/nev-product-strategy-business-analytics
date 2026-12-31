@@ -3,7 +3,7 @@
 **一款19.98万元的家庭纯电SUV，值不值得立项？**
 从市场规模、竞品价格、单车盈利和政策变化四个方面判断，给出分阶段的决策方案。
 
-[交互报告](docs/index.html) · [一页决策简报](docs/decision_brief.md) · [数据口径和用户验证计划](docs/validation.md)
+[交互报告](docs/index.html) · [一页决策简报](docs/decision_brief.md) · [数据口径和用户验证计划](docs/validation.md) · [学习手册](docs/study_guide.md)
 
 ## 结论
 **暂不立项。** 按现有假设，基准情景每年约亏0.32亿元；如果2028年补贴和税收优惠退出，单车贡献会从约2.0万元降到约0.4万元。
